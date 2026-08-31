@@ -4,7 +4,7 @@ This project presents an interactive E-Commerce Sales and Profit Analytics dashb
 The dashboard provides an overview of sales performance, profitability, orders, customers, product categories, sub-categories, monthly revenue trends, and regional revenue.
 
 ## Dashboard Preview
-![E-Commerce Sales & Profit Analytics Dashboard](images/Ecommerce_Sales_Profit_Analytics_Dashboard.png)
+![E-Commerce Sales & Profit Analytics Dashboard](images/https://github.com/mohammad-alfaiz-ansari/Ecommerce-Sales-Profit-Analytics/blob/main/E-Commerce-Sales-Profit-Analytics-Dashboard.png)
 ## Objectives
 The main objectives of this project are to:
 - Analyze overall revenue and profit performance
